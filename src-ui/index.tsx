@@ -87,9 +87,6 @@ const App: React.FC<{
       <FormField name="password" label="Password" rules={[{ required: true }]}>
         <Form.Control className="custom-input" type="password" placeholder="Enter password" required />
       </FormField>
-      <RcForm.Field name="familyId">
-        <input type="hidden" />
-      </RcForm.Field>
       {(!!familyList || !!familyId) && (
         <FormField name="familyId" label="Family">
           <Form.Control as="select" className="custom-select" type="select" required>
